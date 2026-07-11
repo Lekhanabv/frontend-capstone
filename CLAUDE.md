@@ -128,3 +128,4 @@ npm run format    # Run Prettier
 3. Do not add unnecessary abstractions or dependencies.
 4. Verify TypeScript compiles without errors after changes.
 5. Test interactive features manually in the browser during development.
+Updated project conventions.
