@@ -1,3 +1,5 @@
+## Author
+Lekhana B V
 # Frontend AI Engineering Capstone
 
 A modern web application built as a capstone project for Frontend AI Engineering — combining polished UI/UX with intelligent, AI-powered features.
