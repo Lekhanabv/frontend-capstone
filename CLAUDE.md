@@ -128,4 +128,9 @@ npm run format    # Run Prettier
 3. Do not add unnecessary abstractions or dependencies.
 4. Verify TypeScript compiles without errors after changes.
 5. Test interactive features manually in the browser during development.
-Updated project conventions.
+
+## Project Rules Learned
+
+1. Always validate user input using React Hook Form and Zod before submitting forms.
+2. Keep reusable UI components inside the `src/components/ui` directory to maintain consistency.
+3. Test the application locally with Vite and verify form validation before committing changes.
